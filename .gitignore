@@ -1,0 +1,19 @@
+# User Data (CRITICAL: Do not commit!)
+vault.lock
+vault.salt
+vault/
+*_backup_*
+
+# Compiled Binaries
+*.dll
+*.exe
+*.o
+*.obj
+
+# Python
+__pycache__/
+*.pyc
+
+# Temporary Files
+*.zip
+temp_vault
